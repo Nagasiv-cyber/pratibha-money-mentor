@@ -1,0 +1,71 @@
+---
+comprehensive_financial_health_analysis:
+  description: 'Analyze the complete financial profile: monthly income ₹{monthly_income},
+    monthly expenses ₹{monthly_expenses}, current savings ₹{current_savings}, age
+    {age}, annual deductions ₹{annual_deductions}. Evaluate financial health considering
+    Indian economic conditions, inflation rates, and financial instruments. Research
+    current Indian tax saving options and investment opportunities suitable for the
+    profile.'
+  expected_output: 'A comprehensive financial health report containing: 1) Money Health
+    Score (0-100 scale) with detailed breakdown, 2) Emergency fund analysis (current
+    vs required 6-12 months expenses), 3) Tax savings potential under Section 80C,
+    80D, NPS, etc., 4) Financial gaps and risk assessment, 5) Top 3 immediate action
+    items with specific Indian financial instruments and strategies'
+  agent: indian_financial_analyst
+fire_retirement_planning:
+  description: 'Create a detailed FIRE (Financial Independence Retire Early) plan
+    based on: monthly income ₹{monthly_income}, monthly savings capacity ₹{monthly_savings},
+    current age {age}, desired retirement age {retirement_age}, desired monthly lifestyle
+    cost ₹{lifestyle_cost}. Research current Indian market returns, inflation rates,
+    and retirement instruments to create a realistic plan.'
+  expected_output: 'A complete FIRE retirement plan including: 1) Total corpus needed
+    for financial independence considering Indian inflation (6-8%), 2) Recommended
+    monthly SIP amount across different instruments (ELSS, Index funds, PPF, NPS),
+    3) Timeline to achieve FIRE with milestone tracking, 4) Feasibility analysis with
+    alternative scenarios, 5) Specific action steps with Indian investment platforms
+    and instruments'
+  agent: indian_retirement_planner
+  context:
+  - comprehensive_financial_health_analysis
+investment_portfolio_analysis:
+  description: 'Analyze the investment portfolio with holdings data: {portfolio_holdings}
+    and total portfolio value ₹{total_portfolio_value}. Research current performance
+    of Indian mutual funds, evaluate fund overlap, and assess portfolio concentration.
+    Use current Indian market data and fund performance metrics.'
+  expected_output: 'A detailed portfolio analysis report containing: 1) XIRR calculation
+    and returns analysis, 2) Expense ratio analysis of all holdings, 3) Portfolio
+    overlap assessment between funds, 4) Concentration risk evaluation (sector/fund
+    house wise), 5) Asset allocation review, 6) Specific rebalancing recommendations
+    with Indian fund suggestions and exit strategies'
+  agent: indian_investment_advisor
+  context:
+  - comprehensive_financial_health_analysis
+small_business_financial_optimization:
+  description: 'Optimize finances for Indian small business: business monthly revenue
+    ₹{business_revenue}, personal income ₹{personal_income}, combined monthly expenses
+    ₹{combined_expenses}, business type {business_type}. Analyze business and personal
+    finance integration, tax optimization strategies, and growth planning for Indian
+    small business context.'
+  expected_output: 'A comprehensive small business financial optimization report including:
+    1) Business-personal finance separation strategy, 2) GST and Income Tax optimization
+    opportunities, 3) Working capital management recommendations, 4) Business insurance
+    and risk management plan, 5) Growth funding options suitable for Indian SMEs,
+    6) Cash flow improvement strategies, 7) Specific action plan for next 6 months'
+  agent: indian_small_business_financial_advisor
+  context:
+  - comprehensive_financial_health_analysis
+complete_financial_analysis_report:
+  description: Synthesize all financial analysis findings to create a comprehensive
+    report. Combine insights from financial health analysis and retirement planning
+    to provide integrated recommendations. Create a holistic view of the financial
+    situation with prioritized action items.
+  expected_output: 'An integrated financial analysis report containing: 1) Executive
+    Summary with overall financial score and key findings, 2) Prioritized action plan
+    with timeline and expected outcomes, 3) Integrated investment and retirement strategy,
+    4) Risk assessment and mitigation plan, 5) 3-month, 6-month, and 1-year financial
+    milestones, 6) Recommended Indian financial service providers and platforms'
+  agent: indian_financial_analyst
+  context:
+  - fire_retirement_planning
+  - investment_portfolio_analysis
+  - small_business_financial_optimization

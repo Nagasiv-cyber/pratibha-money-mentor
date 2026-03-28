@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Roboto+Mono:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Gradients */
+    --gradient-hero: linear-gradient(135deg, #FF6B6B, #4ECDC4, #45B7D1);
+    --gradient-success: linear-gradient(135deg, #84FAB0, #8FD3F4);
+    --gradient-warning: linear-gradient(135deg, #FA709A, #FEE140);
+    --gradient-purple: linear-gradient(135deg, #667EEA, #764BA2);
+    --gradient-magenta: linear-gradient(135deg, #764BA2, #F093FB);
+    --gradient-fire: linear-gradient(135deg, #FF6B6B, #FF8E53);
+    --gradient-teal: linear-gradient(135deg, #4ECDC4, #44A08D);
+    --gradient-gold: linear-gradient(135deg, #FFA751, #FFE259);
+    --gradient-pink-gold: linear-gradient(135deg, #FA709A, #FEE140);
+    
+    /* Legacy Fallbacks pending refactoring */
+    --color-primary-dark: #667EEA;
+    --color-primary-main: #FF6B6B;
+    --color-primary-light: #4ECDC4;
+    --color-primary-lightest: #F5F3EF;
+
+    /* Colors */
+    --color-success: #2ECC71;
+    --color-warning: #F39C12;
+    --color-error: #E74C3C;
+    --color-info: #3498DB;
+    --color-white: #FFFFFF;
+    --color-text-dark: #2C3E50;
+    --color-text-light: #7F8C8D;
+    
+    --color-text-primary: #2C3E50;
+    --color-text-secondary: #7F8C8D;
+    --color-text-tertiary: #BDC3C7;
+    --color-background-primary: #F8F9FA;
+    --color-background-secondary: #FFFFFF;
+    --color-background-tertiary: #ECF0F1;
+    --color-border: #E0E0FF;
+    
+    /* Typography */
+    --font-family-display: "Inter", sans-serif;
+    --font-family-body: "Inter", sans-serif;
+    --font-family-mono: "Roboto Mono", monospace;
+    
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+    
+    /* Border Radius */
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-full: 50%;
+    
+    /* Shadows */
+    --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 8px 25px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 12px 30px rgba(102, 126, 234, 0.2);
+    --shadow-xl: 0 16px 40px rgba(0, 0, 0, 0.2);
+    
+    /* Animations */
+    --transition-fast: 150ms ease-out;
+    --transition-normal: 300ms ease-in-out;
+    --transition-slow: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  body {
+    @apply font-body text-text-primary bg-background-primary antialiased;
+  }
+}
