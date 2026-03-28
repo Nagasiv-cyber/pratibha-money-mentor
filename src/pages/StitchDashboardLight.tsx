@@ -136,7 +136,7 @@ const StitchDashboardLight = () => {
 {/*  Action 1  */}
 <div className="bg-white p-6 rounded-xl shadow-[0px_24px_48px_rgba(36,47,65,0.03)] flex gap-6 items-center group">
 <div className="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0">
-<img alt="Savings" className="w-full h-full object-cover" data-alt="close up of gold coins stacked neatly on a white surface with soft light and minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBI-AL2f9XDAr8OkT44sMgwtZGfV-POTSS3hhG6_fLMEayAZhFkmxGctHeLdQXuD1r7wLzpK9gyQ4ETRjjHxNwz-bhy_mIDId8kvevdaKBZaZdxcA2I0DgRGVu59fVThqNPNfqCDgSb1R1PHz4l0i9swffh2so-T5MKAy8zFQmN_snTZ7SA0dtMDXW48i_i2I7613HPe8QpAITvPcukF5VEdla-KROm6pgxgWbH8-K7I71W2Ozmhezw-bVUNRWEF-Qh35ofaVehojX"/>
+<img alt="Savings" className="w-full h-full object-cover" data-alt="close up of gold coins stacked neatly on a white surface with soft light and minimalist background" src="https://images.unsplash.com/photo-1580514681615-5655a12eb138?auto=format&fit=crop&w=400&q=80"/>
 </div>
 <div className="flex-grow space-y-2">
 <h4 className="font-headline font-bold text-xl text-slate-900">Rebalance Portfolio</h4>
@@ -147,7 +147,7 @@ const StitchDashboardLight = () => {
 {/*  Action 2  */}
 <div className="bg-white p-6 rounded-xl shadow-[0px_24px_48px_rgba(36,47,65,0.03)] flex gap-6 items-center group">
 <div className="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0">
-<img alt="Planning" className="w-full h-full object-cover" data-alt="neatly organized workspace with a calculator, pen and financial documents on a clean white desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiXbXNZ57Ftgs3-4kc5WJKBaWxPE770312DM2RILSsyJXGXJkd9dQ9y_jLRcNFaNPUFwO9F0jaLWeik01nX_Z3cYiBSUOc37N8TKLq8w2meVNzOUfk1iN51EaH_KnnvlaK2Qmd9LNuhyQp5w0_81lNmTMidFWpSxjgm7BVytiYcD73BxYbwy1ZiCaB1nhMcU9eTj2Qo7a8uX_kdyfFiD2vb8utAUUN85ATcJZe_h14LMMLrNjzOR4rvr0GY1c0LON3ACGx8IwAu_NA"/>
+<img alt="Planning" className="w-full h-full object-cover" data-alt="neatly organized workspace with a calculator, pen and financial documents on a clean white desk" src="https://images.unsplash.com/photo-1522852277083-d2a9346f9035?auto=format&fit=crop&w=400&q=80"/>
 </div>
 <div className="flex-grow space-y-2">
 <h4 className="font-headline font-bold text-xl text-slate-900">Refinance Auto Loan</h4>

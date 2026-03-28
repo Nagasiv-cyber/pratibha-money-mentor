@@ -19,7 +19,7 @@ export function TopNav() {
       <div className="flex items-center space-x-8">
         <Link to="/" className="flex items-center space-x-2 text-primary-dark font-bold text-lg">
           <LayoutDashboard className="text-primary-main" />
-          <span>Pratibha</span>
+          <span>Prathiba</span>
         </Link>
         
         <div className="flex items-center space-x-1">
