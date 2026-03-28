@@ -195,9 +195,6 @@ const StitchTax = () => {
 </section>
 </main>
     </div>
-</nav>
-
-    </div>
   );
 };
 
